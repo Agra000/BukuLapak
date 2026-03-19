@@ -1,0 +1,396 @@
+@import url('https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,200..700;1,200..700&family=Playwrite+DK+Loopet:wght@100..400&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+:root{
+    --primary-color:  #F6EAEA;
+    --secondary-color: #E5B7AA;
+    --third-color: #dacfcc;
+    --orange-color: rgb(227, 148, 106);
+    --second-hover: #c0988c;
+    --second-hover-hover: #c2816d;
+    --aktif-color: #FF0000;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+.material-symbols-outlined{
+    color: black;
+}
+
+body {
+    background-color: var(--primary-color);
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header Styles */
+header {
+    background-color: var(--secondary-color);
+    color: rgb(0, 0, 0);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    border-bottom: 3px solid;
+    border-radius: 0 0 10px 10px;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo img{
+    width: 30px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+/* Menu Bar Styles */
+.menu-toggle {
+    display: none;
+    cursor: pointer;
+    font-size: 24px;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+}
+
+.nav-menu li {
+    margin-left: 70px;
+}
+
+.nav-menu a {
+    color: rgb(0, 0, 0);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color .25s;
+}
+
+.nav-menu a:hover {
+    color: var(--aktif-color);
+    font-weight: 700;
+}
+
+.nav-menu .aktif{
+    color: var(--aktif-color);
+    font-weight: bold;
+}
+
+.kanan-mobile > span{
+    display: none;
+}
+
+.profile{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 10px;
+    transition: all .2s;
+}
+
+.profile:hover{
+    background-color: var(--second-hover);
+    cursor: pointer;
+}
+
+.profile > label:hover{
+    cursor: pointer;
+}
+
+/* Main Content Styles */
+.container .atas{
+    display: flex;
+    align-items: center;
+}
+
+.container .search-bar{
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+    margin-right: -150px;
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.container .search-bar > input{
+    padding: 10px 20px;
+    width: 80%;
+    border-radius: 20px 0 0 20px;
+    border: 2.3px solid;
+    cursor: text;
+    background: transparent;
+}
+
+.container .search-bar .submit{
+    display: flex;
+    align-items: center;
+    background-color: var(--orange-color);
+    height: 5.45vh;
+    border: 2.3px solid;
+    padding: 7px;
+    border-left: 1px solid;
+    border-radius: 0 20px 20px 0;
+}
+
+.container .search-bar .submit span,
+.container .wishlist > span{
+    cursor: pointer;
+}
+
+.container .wishlist{
+    display: flex;
+    align-items: center;
+    padding: 7px;
+    margin-top: -8px;
+    gap: 20px;
+}
+
+h2 {
+    margin: 20px 0 15px;
+    color: #000000;
+    border-bottom: 2px solid #000000;
+    padding-bottom: 5px;
+}
+
+/* Book Slider Styles */
+.slider-container {
+    margin: 30px 0;
+    position: relative;
+}
+
+.slider {
+    display: flex;
+    align-items: center;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    padding: 20px 0;
+    gap: 20px;
+    background-color: #ecf0f1;
+    border-radius: 8px;
+}
+
+.slider::-webkit-scrollbar {
+    height: 8px;
+}
+
+.slider::-webkit-scrollbar-thumb {
+    background: var(--orange-color);
+    border-radius: 4px;
+}
+
+.slider::-webkit-scrollbar-thumb:hover{
+    cursor: grab;
+}
+
+.book {
+    scroll-snap-align: start;
+    flex: 0 0 200px;
+    background-color: var(--third-color);
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.book:hover {
+    transform: translateY(-5px);
+}
+
+.book-cover {
+    width: 150px;
+    height: 200px;
+    background: url('../logo/Jujutsu_kaisen.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: 0 auto 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+}
+
+.book-title {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.book-author {
+    color: #7f8c8d;
+    font-size: 14px;
+}
+
+.borrow-count {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #000000;
+}
+
+.slider-nav {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.slider-btn {
+    width: 40px;
+    height: 40px;
+    background-color: var(--second-hover);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    margin: 0 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    transition: background-color 0.3s;
+}
+
+.slider-btn:hover {
+    background-color: var(--second-hover-hover);
+}
+
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 20px 0;
+    margin-top: auto; 
+    width: 100%;
+    position: relative;
+    bottom: 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer-content .kiri {
+    display: flex;
+    gap: 20px;
+}
+/* 
+footer {
+    background-color: #000000;
+    color: white;
+    padding: 10px 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-content .kiri{
+    display: flex;
+    gap: 70px;
+} */
+
+.footer-content .kiri > h4{
+    font-weight: 300;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.footer-content .kanan{
+    cursor: default;
+}
+
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .menu-toggle,
+    .kanan-mobile > span {
+        display: block;
+    }
+
+    .logo,
+    .kanan-mobile .profile > label{
+        display: none;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        left: -50vh;
+        width: 40%;
+        height: 100%;
+        background-color: var(--secondary-color);
+        flex-direction: column;
+        align-items: center;
+        padding-top: 15%;
+        gap: 10px;
+        transition: left 0.3s;
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-menu li {
+        margin: 15px 0;
+    }
+
+    .kanan-mobile{
+        display: flex;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .kanan-mobile > span{
+        padding: 10px;
+        border-radius: 10px;
+        transition: all .2s;
+    }
+
+    .kanan-mobile > span:hover{
+        background-color: var(--second-hover);
+        cursor: pointer;
+    }
+
+    .container .atas .wishlist{
+        display: none;
+    }
+
+    .container .atas .search-bar{
+        justify-content: center;
+    }
+
+    .book {
+        flex: 0 0 160px;
+    }
+
+    .book-cover {
+        width: 120px;
+        height: 160px;
+    }
+}

@@ -1,0 +1,188 @@
+
+:root {
+    --primary-color:  #F6EAEA;
+    --secondary-color: #E5B7AA;
+    --font-size-large: 24px;
+  }
+  
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 20px;
+}
+
+body{
+    background-color: var(--primary-color);
+    padding: 1%;
+}
+
+.all{
+    display: flex;
+    justify-content: space-between;
+    height: 95.5vh;
+}
+
+.leftbar{
+    display: flex;
+    position: relative;
+    gap: 30px;
+    width: 650px;
+    padding: 0 20% 40% 0;
+}
+
+.leftbar .second-leftbar{
+    display: flex;
+    flex-direction: column;
+    margin-top: 10%;
+}
+
+.top > img{
+    width: 30px;
+}
+
+.leftbar .second-leftbar > .bottom{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding-left: 5%;
+}
+
+.leftbar .second-leftbar .bot-top{
+    display: flex;  
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.leftbar .second-leftbar .bot-top > h2 > b{
+    font-size: 45px;
+}
+
+.leftbar .second-leftbar .bot-top > p{
+    font-size: 18px;
+}
+
+.leftbar .second-leftbar .bot-content .input-login{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.leftbar .second-leftbar .bot-content .form-login{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.leftbar .second-leftbar .bot-content .form-login > input{
+    width: 65.5vh;
+    padding: 2%;
+    border-radius: 10px;
+    border: solid 2px black;
+    background-color: var(--primary-color);
+}
+
+.leftbar .second-leftbar .bot-content-remember{
+    display: flex;
+    justify-content: space-between;
+}
+
+.leftbar .second-leftbar .bot-content-remember .forgot > a{
+    text-decoration: none;
+    color: black;
+}
+
+.leftbar .second-leftbar .bot-content .submit-button{
+    display: flex;
+    justify-content: center;
+}
+
+.leftbar .second-leftbar .bot-content .submit-button > a{
+    display: block;
+    margin-top: 5%;
+    padding: 2%;
+    text-align: center;
+    text-decoration: none;
+    color: var(--primary-color);
+    width: 50%;
+    background-color: var(--secondary-color);
+    border-radius: 10px;
+    font-size: 23px;
+}
+
+.leftbar .second-leftbar .bot-bottom{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.leftbar .second-leftbar .bot-bottom > p{
+    display: block;
+    text-align: center;
+}
+
+.leftbar .second-leftbar .bot-bottom .logo{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 80px;
+    margin-bottom: 10%;
+}
+
+.leftbar .second-leftbar .bot-bottom .logo .listlogo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--secondary-color);
+    border-radius: 10px;
+    padding: 1%;
+    width: 70px;
+    cursor: pointer;
+}
+
+.leftbar .second-leftbar .bot-bottom .logo .listlogo > img{
+    width: 100px;
+}
+
+.leftbar .second-leftbar .bot-bottom .register{
+    text-align: center;
+}
+
+.leftbar .second-leftbar .bot-bottom .register > p > a{
+    text-decoration: none;
+    color: black;
+}
+
+/* leftbar bar Login */
+.rightbar{
+    background-color: var(--secondary-color);
+    padding: 5% 4%;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+}
+
+.rightbar .top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rightbar .top > img{
+    width: 60%;
+}
+
+.rightbar .bottom{
+    display: flex;
+    gap: 30px;
+}
+
+.rightbar .bottom > p > a{
+    text-decoration: none;
+    color: black;
+}

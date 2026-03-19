@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/books.css">
+     <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/books.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <title>Books | Bukulapak</title>
+</head>
+<body>
+   <header>
+        <div class="header-container">
+            <div class="logo" onclick="window.location.href='home.html'"><img src="logo/logo_bukulapak_doang.png" alt=""></div>
+            <div class="menu-toggle">☰</div>
+            <ul class="nav-menu">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="books.html" class="aktif">Books</a></li>
+                <li><a href="library.html">Library</a></li>
+                <li><a href="community.html">Community</a></li>
+            </ul>
+            <div class="kanan-mobile">
+                <span class="material-symbols-outlined">
+                    bookmark
+                </span>
+                <span class="material-symbols-outlined">
+                    notifications
+                </span>
+                <div class="profile" onclick="window.location.href='#'">
+                    <label for="">Gus Richie</label>
+                    <span class="material-symbols-outlined">
+                        account_circle
+                    </span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="atas">
+            <div class="search-bar">
+                <input type="text" placeholder="Search Books" id="searchInput">
+                <div class="submit">
+                    <span class="material-symbols-outlined">
+                        search
+                    </span>
+                </div>
+            </div>
+            <div class="wishlist">
+                <span class="material-symbols-outlined">
+                    bookmark
+                </span>
+                <span class="material-symbols-outlined">
+                    notifications
+                </span>
+            </div>
+        </div>
+
+        <!-- Filter Section -->
+        <div class="filter-section">
+            <div class="filter-group">
+                <span class="filter-label">Filter by:</span>
+                <select id="genreFilter" class="filter-select">
+                    <option value="">All Genres</option>
+                    <option value="Action">Action</option>
+                    <option value="Adventure">Adventure</option>
+                    <option value="Fantasy">Fantasy</option>
+                    <option value="Horror">Horror</option>
+                    <option value="Romance">Romance</option>
+                    <option value="Sci-Fi">Sci-Fi</option>
+                    <option value="Mystery">Mystery</option>
+                    <option value="Comedy">Comedy</option>
+                </select>
+                <select id="yearFilter" class="filter-select">
+                    <option value="">All Years</option>
+                    <option value="2025">2025</option>
+                    <option value="2024">2024</option>
+                    <option value="2023">2023</option>
+                    <option value="2022">2022</option>
+                    <option value="2021">2021</option>
+                    <option value="2020">2020</option>
+                    <option value="2019">2019</option>
+                    <option value="2018">2018</option>
+                </select>
+            </div>
+            <button id="resetFilters" class="reset-btn">Reset Filters</button>
+        </div>
+
+        <div class="manga-grid" id="mangaContainer">
+            <!-- Manga cards will be inserted here by JavaScript -->
+        </div>
+
+        <div class="pagination" id="pagination">
+            <!-- Pagination will be inserted here by JavaScript -->
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+           <div class="kiri">
+               <h4>About us</h4>
+               <h4>Privacy & Policy</h4>
+               <h4>Terms</h4>
+           </div>
+           <div class="kanan">
+               <h4>&COPY; 2025 PT. Bukulapak. All Rights Reserved</h4>
+           </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/buku.js"></script>
+</body>
+</html>

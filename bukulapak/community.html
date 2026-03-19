@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="css/community.css">
+    <link rel="stylesheet" href="css/home.css">
+    <title>Community | Bukulapak</title>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo" onclick="window.location.href='home.html'"><img src="logo/logo_bukulapak_doang.png" alt=""></div>
+            <div class="menu-toggle">☰</div>
+            <ul class="nav-menu">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="library.html">Library</a></li>
+                <li><a href="community.html" class="aktif">Community</a></li>
+            </ul>
+            <div class="kanan-mobile">
+                <span class="material-symbols-outlined">
+                    bookmark
+                </span>
+                <span class="material-symbols-outlined">
+                    notifications
+                </span>
+                <div class="profile" onclick="window.location.href='#'">
+                    <label for="">Gus Richie</label>
+                    <span class="material-symbols-outlined">
+                        account_circle
+                    </span>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <div class="forum-container">
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Post Creator -->
+            <section class="post-creator">
+                <div class="post-input">
+                    <div class="avatar">
+                        <span class="material-symbols-outlined">
+                            account_circle
+                        </span>
+                    </div>
+                    
+                    <form class="post-form" id="postForm">
+                        <textarea placeholder="What's happening?" id="postContent"></textarea>
+                        <div class="post-actions">
+                            <div class="action-icons">
+                                <span class="material-symbols-outlined">image</span>
+                                <span class="material-symbols-outlined">gif_box</span>
+                                <span class="material-symbols-outlined">mood</span>
+                                <span class="material-symbols-outlined">schedule</span>
+                            </div>
+                            <button type="submit" class="post-button" id="postButton">Post</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+            
+            <!-- Posts Feed -->
+            <section class="posts-feed" id="postsFeed">
+                <!-- Posts will be added here dynamically -->
+            </section>
+        </main>
+    </div>
+
+    <script src="js/comun.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

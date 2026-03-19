@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/books.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="css/borrow.css">
+    <title>Book Details | Bukulapak</title>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo" onclick="window.location.href='home.html'"><img src="logo/logo_bukulapak_doang.png" alt=""></div>
+            <div class="menu-toggle">☰</div>
+            <ul class="nav-menu">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="library.html">Library</a></li>
+                <li><a href="community.html">Community</a></li>
+            </ul>
+            <div class="kanan-mobile">
+                <span class="material-symbols-outlined">
+                    bookmark
+                </span>
+                <span class="material-symbols-outlined">
+                    notifications
+                </span>
+                <div class="profile" onclick="window.location.href='#'">
+                    <label for="">Gus Richie</label>
+                    <span class="material-symbols-outlined">
+                        account_circle
+                    </span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="book-detail-container">
+            <!-- Book Cover Section -->
+            <div class="book-cover-container">
+                <div class="book-cover" id="bookCover"></div>
+            </div>
+
+            <!-- Book Info Section -->
+            <div class="book-info">
+                <h1 class="book-title" id="bookTitle">Jujutsu Kaisen, vol 1</h1>
+                <p class="book-author" id="bookAuthor">by Gege Akutami</p>
+
+                <!-- Book Meta Information -->
+                <div class="book-meta">
+                    <div class="meta-item">
+                        <span class="material-symbols-outlined meta-icon">star</span>
+                        <div>
+                            <div class="meta-label">Rating</div>
+                            <div class="meta-value">4.8/5 (1,240 reviews)</div>
+                        </div>
+                    </div>
+                    <div class="meta-item">
+                        <span class="material-symbols-outlined meta-icon">menu_book</span>
+                        <div>
+                            <div class="meta-label">Pages</div>
+                            <div class="meta-value">192 pages</div>
+                        </div>
+                    </div>
+                    <div class="meta-item">
+                        <span class="material-symbols-outlined meta-icon">calendar_month</span>
+                        <div>
+                            <div class="meta-label">Published</div>
+                            <div class="meta-value">March 2018</div>
+                        </div>
+                    </div>
+                    <div class="meta-item">
+                        <span class="material-symbols-outlined meta-icon">category</span>
+                        <div>
+                            <div class="meta-label">Genre</div>
+                            <div class="meta-value">Action, Fantasy, Horror</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Book Description -->
+                <div class="book-description">
+                    <p>Yuji Itadori is a genius at track and field, but he has no interest running around in circles. When supernatural monsters attack his friends, he suddenly finds himself thrust into the world of Curses—dreadful beings formed from human malice and negativity—after swallowing a cursed item to save his friends!</p>
+                    <p>Yuji finds himself enrolled in the Tokyo Prefectural Jujutsu High School, an organization that fights the Curses. But as he begins his training, the horrors of the Cursed world grow ever stronger, and Yuji must quickly become strong enough to survive.</p>
+                </div>
+
+                <h3 class="availability-title">Available at these libraries:</h3>
+                <div class="library-availability" id="libraryAvailability">
+                     <span class="library-badge">Central Public Library (1.2 km)</span>
+                     <span class="library-badge">South Jakarta Library (2.5 km)</span>
+                     <span class="library-badge">West Jakarta Community Library (3.1 km)</span>
+
+                </div>
+
+                <!-- Borrow Section -->
+                <div class="borrow-section">
+                    <button class="borrow-btn" id="borrowBtn">
+                       Borrow This Book
+                    </button>
+                    <button class="wishlist-btn" id="WishBtn">
+                        <span class="material-symbols-outlined">bookmark_add</span> Add to Wishlist
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="kiri">
+                <h4>About us</h4>
+                <h4>Privacy & Policy</h4>
+                <h4>Terms</h4>
+            </div>
+            <div class="kanan">
+                <h4>&COPY; 2025 PT. Bukulapak. All Rights Reserved</h4>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('WishBtn').addEventListener('click', function() {
+                Swal.fire({
+                title: "Good job!",
+                text: `You have added Jujutsu Kaisen Vol 1 to wishlist`,
+                icon: "success"
+                });
+            });
+
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</body>
+</html>

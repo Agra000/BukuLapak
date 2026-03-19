@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/library.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <title>Library | Bukulapak</title>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo" onclick="window.location.href='home.html'"><img src="logo/logo_bukulapak_doang.png" alt=""></div>
+            <div class="menu-toggle">☰</div>
+            <ul class="nav-menu">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="books.html">Books</a></li>
+                <li><a href="library.html" class="aktif">Library</a></li>
+                <li><a href="community.html">Community</a></li>
+            </ul>
+            <div class="kanan-mobile">
+                <span class="material-symbols-outlined">
+                    bookmark
+                </span>
+                <span class="material-symbols-outlined">
+                    notifications
+                </span>
+                <div class="profile" onclick="window.location.href='#'">
+                    <label for="">Gus Richie</label>
+                    <span class="material-symbols-outlined">
+                        account_circle
+                    </span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="atas">
+            <div class="search-bar">
+                <input type="text" placeholder="Search Library Nearby" id="librarySearch">
+                <div class="submit">
+                    <span class="material-symbols-outlined">
+                        search
+                    </span>
+                </div>
+            </div>
+            <div class="wishlist">
+                <span class="material-symbols-outlined">
+                    bookmark
+                </span>
+                <span class="material-symbols-outlined">
+                    notifications
+                </span>
+            </div>
+        </div>
+
+        <div class="map-hero">
+            <img src="logo/map.png" alt="Library Locations Map">
+            <div class="map-overlay">
+                <h2>Find Libraries Near You</h2>
+                <p>Discover public libraries in your area with thousands of books available</p>
+            </div>
+        </div>
+
+        <h2>Nearby Libraries</h2>
+        <div class="library-list" id="libraryContainer">
+            <!-- list perpus ada di js ye -->
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="kiri">
+                <h4>About us</h4>
+                <h4>Privacy & Policy</h4>
+                <h4>Terms</h4>
+            </div>
+            <div class="kanan">
+                <h4>&COPY; 2025 PT. Bukulapak. All Rights Reserved</h4>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/perpus.js"></script>
+</body>
+</html>
